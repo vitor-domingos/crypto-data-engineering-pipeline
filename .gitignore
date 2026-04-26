@@ -1,0 +1,23 @@
+# --- SEGURANÇA (O MAIS IMPORTANTE) ---
+# Nunca suba sua chave de acesso do Google Cloud
+credentials.json
+
+# --- DADOS (DATA LAKE LOCAL) ---
+# Não suba os arquivos de dados (Parquet, CSV, etc) 
+# Projetos de Big Data guardam dados no Storage/Cloud, não no Git
+my_local_datalake/
+*.parquet
+*.csv
+*.json
+!credentials.json # (Esta linha é apenas um lembrete, a primeira já bloqueia)
+
+# --- PYTHON ---
+# Arquivos gerados automaticamente pelo Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# --- SISTEMA OPERACIONAL ---
+.DS_Store
+Thumbs.db
